@@ -1,0 +1,36 @@
+cluster.local_app.external.upstream_rq_200: 274
+cluster.local_app.external.upstream_rq_2xx: 274
+cluster.local_app.external.upstream_rq_503: 176
+cluster.local_app.external.upstream_rq_5xx: 176
+cluster.local_app.external.upstream_rq_completed: 450
+cluster.local_app.upstream_rq_0rtt: 0
+cluster.local_app.upstream_rq_200: 274
+cluster.local_app.upstream_rq_2xx: 274
+cluster.local_app.upstream_rq_503: 176
+cluster.local_app.upstream_rq_5xx: 176
+cluster.local_app.upstream_rq_active: 0
+cluster.local_app.upstream_rq_active_overflow: 0
+cluster.local_app.upstream_rq_cancelled: 0
+cluster.local_app.upstream_rq_completed: 450
+cluster.local_app.upstream_rq_maintenance_mode: 0
+cluster.local_app.upstream_rq_max_duration_reached: 0
+cluster.local_app.upstream_rq_pending_active: 0
+cluster.local_app.upstream_rq_pending_failure_eject: 132
+cluster.local_app.upstream_rq_pending_overflow: 0
+cluster.local_app.upstream_rq_pending_total: 400
+cluster.local_app.upstream_rq_per_try_idle_timeout: 0
+cluster.local_app.upstream_rq_per_try_timeout: 0
+cluster.local_app.upstream_rq_retry: 0
+cluster.local_app.upstream_rq_retry_backoff_exponential: 0
+cluster.local_app.upstream_rq_retry_backoff_ratelimited: 0
+cluster.local_app.upstream_rq_retry_limit_exceeded: 0
+cluster.local_app.upstream_rq_retry_overflow: 0
+cluster.local_app.upstream_rq_retry_success: 0
+cluster.local_app.upstream_rq_rx_reset: 0
+cluster.local_app.upstream_rq_rx_reset_no_error: 0
+cluster.local_app.upstream_rq_timeout: 0
+cluster.local_app.upstream_rq_total: 320
+cluster.local_app.upstream_rq_tx_reset: 0
+cluster.local_app.external.upstream_rq_time: P0(86.5,22.5) P25(86.5,96.28571428571429) P50(86.5,113.28125000000001) P75(86.5,126.42857142857143) P90(86.5,151.11111111111111) P95(86.5,184) P99(86.5,255) P99.5(86.5,515) P99.9(86.5,3250) P100(86.5,3250)
+cluster.local_app.upstream_rq_per_cx: P0(nan,1.0004629629629629) P25(nan,1.0310185185185186) P50(nan,1.0620370370370371) P75(nan,1.0930555555555557) P90(nan,2.049056603773585) P95(nan,2.0735849056603772) P99(nan,2.0943396226415096) P99.5(nan,2.0962264150943395) P99.9(nan,2.09811320754717) P100(nan,2.09811320754717)
+cluster.local_app.upstream_rq_time: P0(86.5,22.5) P25(86.5,96.28571428571429) P50(86.5,113.28125000000001) P75(86.5,126.42857142857143) P90(86.5,151.11111111111111) P95(86.5,184) P99(86.5,255) P99.5(86.5,515) P99.9(86.5,3250) P100(86.5,3250)

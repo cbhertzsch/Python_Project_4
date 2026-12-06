@@ -1,0 +1,36 @@
+cluster.backend_cluster.external.upstream_rq_200: 4
+cluster.backend_cluster.external.upstream_rq_2xx: 4
+cluster.backend_cluster.external.upstream_rq_503: 2
+cluster.backend_cluster.external.upstream_rq_5xx: 2
+cluster.backend_cluster.external.upstream_rq_completed: 6
+cluster.backend_cluster.upstream_rq_0rtt: 0
+cluster.backend_cluster.upstream_rq_200: 4
+cluster.backend_cluster.upstream_rq_2xx: 4
+cluster.backend_cluster.upstream_rq_503: 2
+cluster.backend_cluster.upstream_rq_5xx: 2
+cluster.backend_cluster.upstream_rq_active: 0
+cluster.backend_cluster.upstream_rq_active_overflow: 0
+cluster.backend_cluster.upstream_rq_cancelled: 0
+cluster.backend_cluster.upstream_rq_completed: 6
+cluster.backend_cluster.upstream_rq_maintenance_mode: 0
+cluster.backend_cluster.upstream_rq_max_duration_reached: 0
+cluster.backend_cluster.upstream_rq_pending_active: 0
+cluster.backend_cluster.upstream_rq_pending_failure_eject: 0
+cluster.backend_cluster.upstream_rq_pending_overflow: 0
+cluster.backend_cluster.upstream_rq_pending_total: 6
+cluster.backend_cluster.upstream_rq_per_try_idle_timeout: 0
+cluster.backend_cluster.upstream_rq_per_try_timeout: 0
+cluster.backend_cluster.upstream_rq_retry: 0
+cluster.backend_cluster.upstream_rq_retry_backoff_exponential: 0
+cluster.backend_cluster.upstream_rq_retry_backoff_ratelimited: 0
+cluster.backend_cluster.upstream_rq_retry_limit_exceeded: 0
+cluster.backend_cluster.upstream_rq_retry_overflow: 0
+cluster.backend_cluster.upstream_rq_retry_success: 0
+cluster.backend_cluster.upstream_rq_rx_reset: 0
+cluster.backend_cluster.upstream_rq_rx_reset_no_error: 0
+cluster.backend_cluster.upstream_rq_timeout: 0
+cluster.backend_cluster.upstream_rq_total: 6
+cluster.backend_cluster.upstream_rq_tx_reset: 0
+cluster.backend_cluster.external.upstream_rq_time: P0(nan,0) P25(nan,0) P50(nan,3.05) P75(nan,27.5) P90(nan,30.5) P95(nan,30.5) P99(nan,30.5) P99.5(nan,30.5) P99.9(nan,30.5) P100(nan,30.5)
+cluster.backend_cluster.upstream_rq_per_cx: P0(nan,1.0142857142857142) P25(nan,1.0285714285714285) P50(nan,1.042857142857143) P75(nan,1.0714285714285714) P90(nan,1.0857142857142856) P95(nan,1.0857142857142856) P99(nan,1.0857142857142856) P99.5(nan,1.0857142857142856) P99.9(nan,1.0857142857142856) P100(nan,1.0857142857142856)
+cluster.backend_cluster.upstream_rq_time: P0(nan,0) P25(nan,0) P50(nan,3.05) P75(nan,27.5) P90(nan,30.5) P95(nan,30.5) P99(nan,30.5) P99.5(nan,30.5) P99.9(nan,30.5) P100(nan,30.5)
