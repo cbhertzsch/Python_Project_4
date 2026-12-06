@@ -52,3 +52,20 @@ async def add_instance_header(request, call_next):
         "BACKEND_INSTANCE", "instance-1"
     )
     return response
+
+
+@app.get("/api/slow")
+async def slow_endpoint(seconds: float = 2):
+    if seconds < 0 or seconds > 60:
+        raise HTTPException(status_code=400, detail="Seconds must be between 0 and 60")
+
+    await asyncio.sleep(seconds)
+    return {"message": "Slow request complete", "seconds": seconds}
+
+
+@app.get("/api/fail")
+async def fail_endpoint(code: int = 500):
+    if code < 400 or code > 599:
+        raise HTTPException(status_code=400, detail="Enter an HTTP error code from 400 to 599")
+
+    raise HTTPException(status_code=code, detail="Simulated failure")
