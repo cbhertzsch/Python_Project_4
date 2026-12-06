@@ -33,6 +33,11 @@ static_resources:
                       domains: ["*"]
                       routes:
                         - match:
+                            prefix: "/api/spark/jobs"
+                          route:
+                            cluster: backend_cluster
+                            timeout: 120s
+                        - match:
                             prefix: "/"
                           route:
                             cluster: backend_cluster
