@@ -2,9 +2,11 @@ import asyncio
 from fastapi import FastAPI, HTTPException
 
 from app.db import create_db_pool
+from app.routes.database import router as database_router
 from app.spark import create_spark_session
 
 app = FastAPI()
+app.include_router(database_router)
 
 
 @app.get("/")
