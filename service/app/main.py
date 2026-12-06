@@ -41,3 +41,14 @@ async def health():
             status_code=503,
             detail="PostgreSQL or Spark is unavailable"
         )
+
+
+@app.middleware("http")
+async def add_instance_header(request, call_next):
+    import os
+
+    response = await call_next(request)
+    response.headers["X-Backend-Instance"] = os.getenv(
+        "BACKEND_INSTANCE", "instance-1"
+    )
+    return response
