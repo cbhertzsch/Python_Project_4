@@ -1,19 +1,8 @@
-# Passwords and private settings
-.env
-.env.*
-!.env.example
-
-# Python virtual environments
 venv/
 .venv/
-
-# Python temporary files
+.env
 __pycache__/
 *.pyc
+.pytest_cache/
 
-# Mac temporary files
-.DS_Store
-
-# Temporary logs and generated data
-*.log
-data/
+venv_failed/
