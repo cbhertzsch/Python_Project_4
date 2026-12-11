@@ -9,6 +9,7 @@ def create_spark_session():
         SparkSession.builder
         .appName("Project4_Data_API")
         .master(master)
+        .config("spark.cores.max", "1")
         .getOrCreate()
     )
 
