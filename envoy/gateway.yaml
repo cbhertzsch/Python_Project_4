@@ -42,6 +42,10 @@ static_resources:
                           route:
                             cluster: backend_cluster
                             timeout: 15s
+                            retry_policy:
+                              retry_on: "5xx"
+                              num_retries: 2
+                              per_try_timeout: 3s
                 http_filters:
                   - name: envoy.filters.http.router
                     typed_config:
