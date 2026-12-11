@@ -4,9 +4,11 @@ from fastapi import FastAPI, HTTPException
 from app.db import create_db_pool
 from app.routes.database import router as database_router
 from app.spark import create_spark_session
+from app.routes.spark_jobs import router as spark_jobs_router
 
 app = FastAPI()
 app.include_router(database_router)
+app.include_router(spark_jobs_router)
 
 
 @app.get("/")
@@ -37,6 +39,8 @@ async def health():
         return {"status": "healthy", "postgres": "ok", "spark": "ok"}
 
     except Exception:
+        import traceback
+        traceback.print_exc()
         raise HTTPException(
             status_code=503,
             detail="PostgreSQL or Spark is unavailable"
