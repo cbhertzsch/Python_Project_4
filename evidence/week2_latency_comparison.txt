@@ -1,0 +1,28 @@
+Week 2 - Gateway Latency Comparison
+
+Test method:
+Python HTTP/1.1 load generator
+20 requests, 2 concurrent workers per configuration
+All requests returned HTTP 200.
+
+WITH SIDECARS
+Average: 1.52 ms
+Median: 1.18 ms
+Minimum: 0.92 ms
+Maximum: 4.94 ms
+
+WITHOUT SIDECARS
+Average: 1.41 ms
+Median: 1.05 ms
+Minimum: 0.83 ms
+Maximum: 3.62 ms
+
+Conclusion:
+The configuration with sidecars had an average latency
+0.11 ms higher than the direct-backend configuration.
+This small benchmark suggests limited overhead from
+the additional proxy layer. More repeated testing
+would be needed for a reliable performance conclusion.
+
+The original gateway configuration was restored
+after benchmarking.
