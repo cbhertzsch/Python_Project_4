@@ -56,6 +56,12 @@ static_resources:
       connect_timeout: 2s
       type: STATIC
       lb_policy: ROUND_ROBIN
+      circuit_breakers:
+        thresholds:
+          - priority: DEFAULT
+            max_connections: 5
+            max_pending_requests: 2
+            max_requests: 2
       health_checks:
         - timeout: 2s
           interval: 5s
