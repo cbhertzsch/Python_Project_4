@@ -1,0 +1,13 @@
+Week 2 - Gateway vs Sidecar Statistics
+
+Gateway requests: 12
+Sidecar 1 requests: 593
+Sidecar 2 requests: 209
+Combined sidecar requests: 802
+Difference: 790
+
+Explanation:
+The sidecars receive gateway health checks and direct
+test requests that do not pass through the gateway's
+client-facing listener. The services were also restarted
+at different times, so their counter periods differ.
