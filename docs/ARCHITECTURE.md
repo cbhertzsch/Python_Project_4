@@ -9,6 +9,7 @@ services.
 
 ## Architecture Diagram
 
+```text
 Client (curl)
       |
       v
@@ -30,6 +31,7 @@ Port 8000                Port 8001
           v               v
      PostgreSQL       Apache Spark
       Port 5433       Master 7077
+```
 
 ## Component Responsibilities
 
