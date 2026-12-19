@@ -1,26 +1,48 @@
 #!/bin/bash
-set -e
+set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-echo "Project 4 shutdown"
-echo ""
-echo "First, press Control+C in these Terminal windows:"
-echo "Terminal 1: FastAPI Instance 1 (8000)"
-echo "Terminal 2: FastAPI Instance 2 (8001)"
-echo "Terminal 3: Envoy Gateway (10000)"
-echo "Terminal 4: Sidecar 1 (15001)"
-echo "Terminal 6: Sidecar 2 (15002)"
-echo ""
-read -r -p "Have you stopped those five services? (y/N): " answer
+RUN_DIR="${TMPDIR:-/tmp/}python-project-4-$UID"
 
-if [[ "$answer" != "y" && "$answer" != "Y" ]]; then
-    echo "Shutdown cancelled. Docker containers were left running."
-    exit 0
-fi
+echo "Stopping Project 4 services..."
 
-echo "Stopping Docker containers..."
+stop_service() {
+  local name="$1"
+  local pid_file="$RUN_DIR/$name.pid"
+
+  if [ ! -f "$pid_file" ]; then
+    echo "$name: No saved PID file."
+    return
+  fi
+
+  local pid
+  pid=$(cat "$pid_file")
+
+  if [[ "$pid" =~ ^[0-9]+$ ]] && kill -0 "$pid" 2>/dev/null; then
+    if ps -p "$pid" -o command= | grep -Eq 'uvicorn|envoy'; then
+      kill "$pid"
+      echo "Stopped $name (PID $pid)."
+    else
+      echo "Skipped $name: PID belongs to another process."
+    fi
+  else
+    echo "$name is already stopped."
+  fi
+
+  rm -f "$pid_file"
+}
+
+stop_service gateway
+stop_service sidecar-2
+stop_service sidecar-1
+stop_service fastapi-2
+stop_service fastapi-1
+
+echo ""
+echo "Stopping PostgreSQL and Spark containers..."
 docker stop project2-postgres project2-spark-master project2-spark-worker-1
 
 echo ""
-echo "Docker containers stopped. Your project files and Git commits are safe."
+echo "Shutdown complete."
+echo "Project files, database volumes, and Git commits are preserved."
