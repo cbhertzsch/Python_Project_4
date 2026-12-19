@@ -79,8 +79,10 @@ Check backend health in the gateway:
 
 Run automated tests from the project root:
 
-`cd service`
-`../venv/bin/python -m pytest tests/ -v`
+```bash
+cd service
+../venv/bin/python -m pytest tests/ -v
+```
 
 Both FastAPI instances should return HTTP 200 when healthy.
 
