@@ -1,0 +1,8 @@
+Configuration: two-backends
+Total requests: 20
+Successful requests: 20
+HTTP statuses: {200: 20}
+Average latency: 1.65 ms
+Median latency: 1.20 ms
+Minimum latency: 0.95 ms
+Maximum latency: 4.93 ms
